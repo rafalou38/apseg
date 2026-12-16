@@ -10,9 +10,16 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^2.7.2",
-    "astro-iconify": "^1.2.0",
+    "astro": "^7.5.2",
     "flamethrower-router": "^0.0.0-meme.12",
     "sass": "^1.63.6"
+  },
+  "allowScripts": {
+    "esbuild@0.17.19": true,
+    "@parcel/watcher@2.6.0": true,
+    "fsevents@2.3.3": true
+  },
+  "overrides": {
+    "css-what": "8.1.0"
   }
 }
