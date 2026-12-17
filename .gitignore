@@ -22,3 +22,7 @@ pnpm-debug.log*
 
 # Local Netlify folder
 .netlify
+
+# Local image binaries downloaded for dev (Git LFS pointers tracked in repo).
+# These paths are tracked via Git LFS; keep local real binaries out of commits.
+public/images/
