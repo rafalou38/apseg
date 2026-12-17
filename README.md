@@ -31,20 +31,20 @@ The website presents the association and centralizes its practical information:
 
 ## Prerequisites
 
-- **Node.js** (includes npm). Check your installation:
+- **Node.js** (which includes npm). Check your installation:
 
 ```bash
 node -v
 npm -v
 ```
 
-If Node.js/npm are not installed on macOS, a simple option is:
+If Node.js/npm are not installed, use the official installer for your OS from [nodejs.org](https://nodejs.org/) (the LTS version is recommended).
 
-```bash
-brew install node
-```
+Alternatively, use a package manager:
 
-> Python projects using `venv` are independent: Node.js/npm do not interfere with your Python virtual environments.
+- **macOS**: `brew install node` (Homebrew)
+- **Windows**: `winget install OpenJS.NodeJS.LTS` (or Chocolatey: `choco install nodejs-lts`)
+- **Linux** (Debian/Ubuntu): `sudo apt install nodejs npm` — or use [nvm](https://github.com/nvm-sh/nvm) to install a specific Node.js version without touching the system packages.
 
 ## Local Setup and Development
 
