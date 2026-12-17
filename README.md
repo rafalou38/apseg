@@ -31,7 +31,7 @@ The website presents the association and centralizes its practical information:
 
 ## Prerequisites
 
-- **Node.js** (which includes npm). Check your installation:
+- **Node.js >= 22.23.4** (which includes npm). This project targets Node.js 22 (see `.nvmrc`) and requires `>=22.23.4` (see `engines` in `package.json`). Netlify must use Node.js 22+ to build the site. Check your installation:
 
 ```bash
 node -v

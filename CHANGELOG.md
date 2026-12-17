@@ -7,6 +7,11 @@ Suggested categories: `Added`, `Changed`, `Fixed`, `Security`, `Removed`.
 
 ## [Unreleased]
 
+### 2026-12-17 — Fernando CALVELO
+
+#### Fixed
+- Added `.nvmrc` (`22`) and `engines.node` (`>=22.23.4`) to `package.json` so Netlify uses a Node.js version compatible with Astro 7 and the production build no longer fails at dependency install.
+
 ### 2026-12-16 — Fernando CALVELO
 
 #### Dependency updates
